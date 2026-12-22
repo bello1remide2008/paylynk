@@ -64,8 +64,8 @@ const AboutUs = () => {
             save time, reduce cost, and increase financial inclusion.
           </p>
         </motion.div>
-
-        {/* FEATURES */}
+          </div>
+        
         <div className="grid md:grid-cols-3 gap-4">
 
           <motion.div
