@@ -8,22 +8,25 @@ const AboutUs = () => {
     <div className="min-h-screen bg-gray-50">
 
       {/* HERO SECTION */}
-     <video
-    autoPlay
-    loop
-    muted
-    playsInline
-    className="absolute inset-0 w-full h-full object-cover"
-  >
-    <source src={paylynkVideo} type="video/mp4" />
-  </video>
+      <div className="relative h-[400px] md:h-[500px] overflow-hidden flex items-center justify-center text-center">
 
-
+        {/* Background Video */}
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          preload="metadata"
+          className="absolute inset-0 w-full h-full object-cover"
+        >
+          <source src={paylynkVideo} type="video/mp4" />
+          Your browser does not support video playback.
+        </video>
 
         {/* Dark Overlay */}
         <div className="absolute inset-0 bg-black/50"></div>
 
-        {/* Content */}
+        {/* Hero Content */}
         <div className="relative z-10 text-white p-8">
           <h1 className="text-3xl md:text-5xl font-bold mb-4">
             About Paylynk
@@ -33,10 +36,9 @@ const AboutUs = () => {
             Fast. Secure. Reliable digital payments for everyone.
           </p>
         </div>
-
       </div>
 
-      
+      {/* MAIN CONTENT */}
       <div className="max-w-5xl mx-auto p-6 space-y-10">
 
         {/* WHO WE ARE */}
@@ -64,8 +66,8 @@ const AboutUs = () => {
             save time, reduce cost, and increase financial inclusion.
           </p>
         </motion.div>
-          </div>
-        
+
+        {/* FEATURES */}
         <div className="grid md:grid-cols-3 gap-4">
 
           <motion.div
@@ -134,3 +136,4 @@ const AboutUs = () => {
 };
 
 export default AboutUs;
+
