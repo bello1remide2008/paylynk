@@ -1,11 +1,27 @@
 import { motion } from "framer-motion";
 import { FaShieldAlt, FaBolt, FaUsers } from "react-icons/fa";
+import paylynkanimation from "../assets/paylynkanimation.png";
 
 const AboutUs = () => {
   return (
     <div className="min-h-screen bg-gray-50">
 
       {/* HERO SECTION */}
+      <div className="relative h-[400px] md:h-[500px] overflow-hidden flex items-center justify-center text-center">
+
+  {/* Background Video */}
+  <video
+    autoPlay
+    loop
+    muted
+    playsInline
+    className="absolute inset-0 w-full h-full object-cover"
+  >
+    <source src={paylynkanimation} type="video/mp4" />
+  </video>
+
+  {/* Dark Overlay */}
+  <div className="absolute inset-0 bg-black/50"></div>
       <div className="bg-gradient-to-r from-red-500 to-red-600 text-white p-8 text-center">
         <h1 className="text-3xl font-bold mb-2">About Paylynk</h1>
         <p className="text-sm opacity-90">
