@@ -1,7 +1,7 @@
 
 import { motion } from "framer-motion";
 import { FaShieldAlt, FaBolt, FaUsers } from "react-icons/fa";
-import paylynkVideo from "../assets/paylynkvideo.mp4";
+import paylynkVideo from "../assets/paylynkVideo.mp4";
 
 const AboutUs = () => {
   return (
