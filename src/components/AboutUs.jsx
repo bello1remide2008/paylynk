@@ -1,3 +1,4 @@
+
 import { motion } from "framer-motion";
 import { FaShieldAlt, FaBolt, FaUsers } from "react-icons/fa";
 import paylynkanimation from "../assets/paylynkanimation.png";
@@ -7,26 +8,29 @@ const AboutUs = () => {
     <div className="min-h-screen bg-gray-50">
 
       {/* HERO SECTION */}
-      <div className="relative h-[400px] md:h-[500px] overflow-hidden flex items-center justify-center text-center">
+      <div
+        className="relative h-[400px] md:h-[500px] overflow-hidden flex items-center justify-center text-center"
+        style={{
+          backgroundImage: `url(${paylynkanimation})`,
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+        }}
+      >
 
-  {/* Background Video */}
-  <video
-    autoPlay
-    loop
-    muted
-    playsInline
-    className="absolute inset-0 w-full h-full object-cover"
-  >
-    <source src={paylynkanimation} type="video/mp4" />
-  </video>
+        {/* Dark Overlay */}
+        <div className="absolute inset-0 bg-black/50"></div>
 
-  {/* Dark Overlay */}
-  <div className="absolute inset-0 bg-black/50"></div>
-      <div className="bg-gradient-to-r from-red-500 to-red-600 text-white p-8 text-center">
-        <h1 className="text-3xl font-bold mb-2">About Paylynk</h1>
-        <p className="text-sm opacity-90">
-          Fast. Secure. Reliable digital payments for everyone.
-        </p>
+        {/* Content */}
+        <div className="relative z-10 text-white p-8">
+          <h1 className="text-3xl md:text-5xl font-bold mb-4">
+            About Paylynk
+          </h1>
+
+          <p className="text-sm md:text-lg opacity-90">
+            Fast. Secure. Reliable digital payments for everyone.
+          </p>
+        </div>
+
       </div>
 
       {/* CONTENT */}
@@ -102,10 +106,12 @@ const AboutUs = () => {
             <h2 className="text-xl font-bold text-red-500">1M+</h2>
             <p className="text-xs text-gray-500">Users</p>
           </div>
+
           <div>
             <h2 className="text-xl font-bold text-red-500">500K+</h2>
             <p className="text-xs text-gray-500">Transactions</p>
           </div>
+
           <div>
             <h2 className="text-xl font-bold text-red-500">99.9%</h2>
             <p className="text-xs text-gray-500">Uptime</p>
